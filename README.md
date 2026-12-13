@@ -23,7 +23,7 @@
 
 <div align="center">
   
-[![Installs](https://img.shields.io/visual-studio-marketplace/i/henriqueBruno.github-repository-manager)](https://marketplace.visualstudio.com/items?itemName=henriqueBruno.github-repository-manager)
+[![Installs](https://vsmarketplacebadges.dev/installs-short/henriqueBruno.github-repository-manager.svg)](https://marketplace.visualstudio.com/items?itemName=henriqueBruno.github-repository-manager)
 
 </div>
 
